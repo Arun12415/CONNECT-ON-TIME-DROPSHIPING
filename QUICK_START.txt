@@ -1,0 +1,76 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  CONNECT ON TIME - QUICK START GUIDE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎯 3 STEPS TO LAUNCH:
+
+1️⃣  INSTALL DOCKER
+   Download: https://www.docker.com/products/docker-desktop
+   Install and start Docker Desktop
+
+2️⃣  OPEN TERMINAL/COMMAND PROMPT
+   Windows: Press Win+R, type "cmd", press Enter
+   Mac/Linux: Open Terminal
+
+3️⃣  RUN THESE COMMANDS:
+
+   Windows (Command Prompt):
+   ─────────────────────────
+   cd path\to\connect-on-time
+   docker-compose up --build -d
+
+   Mac/Linux (Terminal):
+   ─────────────────────────
+   cd path/to/connect-on-time
+   ./START.sh
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+⏱️  WAIT 2-3 MINUTES FOR SETUP
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ WHEN READY, OPEN BROWSER:
+
+   🌐 Website:     http://localhost
+   🔐 Admin Login: http://localhost
+
+   📧 Email:       admin@connectontime.com
+   🔑 Password:    admin123
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📋 USEFUL COMMANDS:
+
+   View logs:
+   docker-compose logs -f
+
+   Stop everything:
+   docker-compose down
+
+   Restart:
+   docker-compose restart
+
+   Remove all data:
+   docker-compose down -v
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🐛 TROUBLESHOOTING:
+
+   ❌ "Port already in use"
+      Solution: Stop other apps using port 80
+
+   ❌ "Cannot connect to Docker"
+      Solution: Start Docker Desktop
+
+   ❌ "Database connection failed"
+      Solution: Wait 30 more seconds
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📖 FULL DOCUMENTATION: See README.md
+
+🆘 NEED HELP? Check the issues on GitHub
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
